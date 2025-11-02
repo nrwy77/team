@@ -1,0 +1,92 @@
+.real{
+    background: #004047;
+    position: relative;
+}
+.real_card{
+    position: relative;
+}
+.real_wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+  
+}
+.real h2{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 48px;
+line-height: 100%;
+text-align: center;
+color: #fff;
+padding-top: 140px;
+padding-bottom: 56px;
+}
+.real h2 span{
+    color: #79c8c7;
+}
+.real_card p{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 15px;
+line-height: 167%;
+text-align: center;
+color: #fff;
+margin-bottom: 24px;
+margin-top: 35px;
+z-index: 2;
+position: relative;
+}
+.real_card h3{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 18px;
+line-height: 156%;
+text-align: center;
+color: #79c8c7;
+margin-bottom: 2px;
+}
+.real_card h5{
+    font-family: var(--font-family);
+font-style: italic;
+font-weight: 500;
+font-size: 13px;
+line-height: 138%;
+text-align: center;
+color: #fff;
+margin-bottom: 32px;
+}
+.real_img img{
+    margin: 0 auto;
+    display: block;
+    margin-bottom: 140px;
+}
+.real_img2 img{
+    margin: 0 auto;
+    display: block;
+    position: absolute;
+    left: 0;
+    right: 0;
+}
+.real4 img{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.real5 img{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+@media(max-width:800px){
+    .real_wrapper{
+        display: flex;
+        flex-direction: column;
+    }
+}
+@media(max-width:500px){
+    .real_card{
+        width: 327px;
+    }
+}
+

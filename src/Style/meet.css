@@ -1,0 +1,139 @@
+.meet{
+    background: #004047;
+padding: 140px 0;
+position: relative;
+}
+.meeet img{
+    position: absolute;
+  top: 0;
+  left: 0;
+ 
+}
+.meeet{
+    width: 80px;
+}
+.meettt img{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+.meet h2{
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 100%;
+    text-align: center;
+    color: #fff;
+margin-bottom: 64px;    
+}
+.meet_wrapper{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 76px;
+}
+.meet_card{
+    width: 310px;
+height: 253px;
+background: #012f34;
+}
+.meet_card{
+    width: 100%;
+}
+.meet_card img{
+    margin: 0 auto;
+    display: block;
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+.meet_card h3{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 18px;
+line-height: 156%;
+text-align: center;
+color: #79c8c7;
+}
+.meet_card h4{
+    font-family: var(--font-family);
+font-style: italic;
+font-weight: 500;
+font-size: 15px;
+line-height: 167%;
+text-align: center;
+color: #fff;
+margin-bottom: 28px;
+}
+.meet_card2{
+    width: 31   0px;
+height: 253px;
+background: #002529;
+
+}
+
+
+.meet_card2 p{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 15px;
+line-height: 167%;
+text-align: center;
+color: #fff;
+width: 254px;   
+margin: 0 auto;
+margin-bottom: 24px;    
+}
+.meet_card2 h5{
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 156%;
+    text-align: center;
+    color: #79c8c7;
+    margin-top: 35px;
+   
+}
+.icon img{
+  margin: 0 auto;
+  display: block;
+}
+.icon{
+    display: flex;
+    align-items: center;
+    
+}
+.x img{
+    margin: 0 auto;
+    display: block;
+    margin-top: 35px;
+}
+
+
+
+@media(max-width:1100px){
+  .meet_card{
+    width: 240px;
+  }
+  .meet_card2{
+    width: 240px;
+  }
+}
+@media(max-width:1090px){
+    .meet_card2 p{
+        font-size: 10px;
+        width: 150px;
+    }
+}
+@media(max-width:800px){
+   .meet_wrapper{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+   }
+}
+@media(max-width:500px){
+    .meet_wrapper{
+        display: flex;
+        flex-direction: column;
+        padding-left: 100px;
+    }
+   
+}

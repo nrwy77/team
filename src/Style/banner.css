@@ -1,0 +1,91 @@
+.banner{
+    background: #012f34;    
+position: relative;
+}
+.banner_img4{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+.banner_wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 125px;
+}
+.banner_card{
+    display: flex;
+    flex-direction: column;
+}
+.banner_card1{
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.banner_content h2{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 48px;
+line-height: 100%;
+color: #fff;
+width: 445px;
+margin-top: 198px;
+margin-bottom: 342px;
+}
+.chiziq{
+    width: 10%;
+    border: 1px solid #f67e7e;
+    margin-bottom: 54px;
+}
+.banner_card1{
+    margin-bottom: 54px;
+}
+.banner_card3 h4{
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 156%;
+    color: #f67e7e;
+margin-bottom: 16px;    
+}
+.banner_card3 p{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 15px;
+line-height: 167%;
+color: #fff;
+opacity: 0.8;
+}
+@media(max-width:950px){
+    .banner_wrapper{
+        display: flex;
+        flex-direction: column;
+    }
+    .banner_img4{
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
+}
+@media(max-width:500px){
+    .banner_wrapper{
+        gap: 1px;
+    }
+    .banner_content h2{
+        width: 240px;
+        margin-top: 35px;
+        margin-bottom: 110px;
+    }
+.banner_card1{
+    display: flex;
+    flex-direction: column;
+}
+.banner_card3 h4{
+text-align: center;
+}
+.banner_card3 p{
+    text-align: center;
+    width: 327px;
+}
+}
